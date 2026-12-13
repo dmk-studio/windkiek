@@ -235,7 +235,8 @@
     <h2 data-t="aboutTitle"></h2>
     <p data-t="aboutHome"></p>
     <p data-t="about1"></p>
-    <p><span data-t="about2"></span><span class="aff hidden"> <span data-t="about3"></span></span></p>
+    <p data-t="about2"></p>
+    <p class="aff hidden" data-t="about3"></p>
     <p class="sign" data-t="aboutSign"></p>
     <div class="cta aff hidden">
       <a class="btn dark buy" href="#" target="_blank" rel="sponsored noopener" data-goatcounter-click="buy-about" data-t="ctaBuy"></a>
@@ -285,7 +286,7 @@ const T = {
     tryTitle: "Probier es aus", trySub: "Blättere durch die Seiten, wechsle Einheit und Sprache. Genau so zeichnet es das ePaper.",
     ph1: "Gut ablesbar, auch von der anderen Seite des Raums", ph2: "Ein Spot auf der Seite: Diagramm über die volle Höhe", ph3: "Drei Tasten oben: blättern, aktualisieren, Einstellungen",
     alt1: "Windkiek-Display von vorne auf einem Holztisch, Vorhersage für Mirns und Xanten",
-    alt2: "Windkiek-Display auf einem dunklen Sideboard neben einem Moin-Schriftzug aus Treibholz, Vorhersage für Brouwersdam",
+    alt2: "Windkiek-Display frontal auf einem Holztisch vor heller Wand, Vorhersage für Brouwersdam über die volle Höhe",
     alt3: "Windkiek-Display schräg von der Seite, oben auf dem Gehäuse die Tasten",
     altPw1: "Handy-Screenshot: Liste der gefundenen WLAN-Netze mit Signalstärke",
     altPw2: "Handy-Screenshot: Spot-Einstellungen mit Ortssuche, Kompassrose und Mindestwind",
@@ -316,12 +317,12 @@ const T = {
     instNotAllowed: "Die Installation funktioniert nur über eine sichere Verbindung (https).",
     instNote: "Die Original-Firmware (SenseCraft HMI) wird dabei überschrieben. Du kannst sie jederzeit wieder aufspielen, siehe FAQ.",
     navAbout: "Über mich",
-    aboutTitle: "Hi, ich bin Daniel",
+    aboutTitle: "Moin, ich bin Daniel",
     aboutAlt: "Daniel im Neoprenanzug am Strand bei Sonnenuntergang, daneben sein Kite im Sand",
-    aboutHome: "Gebürtig komme ich aus dem Ammerland im Norden Deutschlands, heute lebe ich im Ruhrgebiet. Bei meinen Großeltern wurde noch Plattdeutsch gesnackt, und ein „Moin“ gehört für mich bis heute einfach dazu, egal zu welcher Tageszeit.",
-    about1: "Ich bin leidenschaftlicher Kiter. Vor jeder Session stellt sich dieselbe Frage: Wann und wo lohnt es sich? Genau diese Antwort wollte ich auf einen Blick haben, ohne jedes Mal das Handy zu zücken.",
-    about2: "Windkiek ist mein Feierabendprojekt: ein Display, das ich selbst jeden Tag nutze und gerne mit euch teile, kostenlos und als Open Source.",
-    about3: "Wenn es euch gefällt, unterstützt mich gerne, indem ihr das reTerminal über meinen Link kauft. Für euch entstehen keine Mehrkosten.",
+    aboutHome: "Ich komme aus dem Ammerland. Bei meinen Großeltern wurde noch Platt gesnackt, und daher kommt auch der Name: „kieken“ heißt auf Platt „gucken“. Heute lebe ich im Kreis Wesel. Zum Kiten fahre ich meistens nach Mirns oder an den Brouwersdam, in Xanten probiere ich mich außerdem im Wingfoilen.",
+    about1: "Vor jeder Session steht dieselbe Frage: Wann lohnt es sich, und wo? Die Antwort wollte ich auf einen Blick sehen, ohne jedes Mal Apps zu öffnen.",
+    about2: "So ist Windkiek als mein Feierabendprojekt entstanden. Ich nutze das Display jeden Tag und teile die Firmware kostenlos und als Open Source.",
+    about3: "Wenn dir Windkiek gefällt, kannst du mich unterstützen, indem du das reTerminal über meinen Link kaufst. Für dich kostet es nichts extra. Die Firmware installierst du danach direkt hier auf der Seite.",
     aboutSign: "Wir sehen uns auf dem Wasser! Daniel",
     q1: "Welche Hardware brauche ich?", a1: "Das Seeed reTerminal E1001 (ESP32-S3 mit 7,5-Zoll-Schwarz-Weiß-ePaper, 800 × 480 Pixel, Akku und drei Tasten). Andere Modelle der E-Serie werden derzeit nicht unterstützt.",
     q2: "Woher kommen die Wetterdaten?", a2: "Von Open-Meteo.com, mit dem Modell „Best Match“: Für jeden Ort wird automatisch das passendste Wettermodell gewählt, in den Niederlanden zum Beispiel KNMI Harmonie. Das Display fragt die Daten selbst ab, es gibt keinen eigenen Server dazwischen.",
@@ -344,7 +345,7 @@ const T = {
     tryTitle: "Try it", trySub: "Flip through the pages, switch unit and language. This is exactly what the ePaper draws.",
     ph1: "Easy to read, even from across the room", ph2: "One spot on a page: chart over the full height", ph3: "Three keys on top: switch pages, update, settings",
     alt1: "Windkiek display from the front on a wooden table, forecast for Mirns and Xanten",
-    alt2: "Windkiek display on a dark sideboard next to a driftwood Moin sign, forecast for Brouwersdam",
+    alt2: "Windkiek display head-on on a wooden table in front of a light wall, forecast for Brouwersdam over the full height",
     alt3: "Windkiek display at an angle, the keys on top of the housing",
     altPw1: "Phone screenshot: list of WiFi networks with signal strength",
     altPw2: "Phone screenshot: spot settings with place search, compass rose and minimum wind",
@@ -375,12 +376,12 @@ const T = {
     instNotAllowed: "Installing only works over a secure connection (https).",
     instNote: "This replaces the original firmware (SenseCraft HMI). You can restore it at any time, see the FAQ.",
     navAbout: "About",
-    aboutTitle: "Hi, I'm Daniel",
+    aboutTitle: "Moin, I'm Daniel",
     aboutAlt: "Daniel in a wetsuit on the beach at sunset, his kite lying in the sand next to him",
-    aboutHome: "I was born in the Ammerland in northern Germany and live in the Ruhr area today. My grandparents still spoke Low German, and a “Moin” is still part of every greeting for me, no matter the time of day.",
-    about1: "I'm a passionate kiter. Before every session it's the same question: when and where is it worth going? I wanted that answer at a glance, without reaching for my phone every time.",
-    about2: "Windkiek is my after-hours project: a display I use myself every day and am happy to share with you, free and open source.",
-    about3: "If you like it, you can support me by buying the reTerminal through my link. It costs you nothing extra.",
+    aboutHome: "I'm from the Ammerland in northern Germany. My grandparents still spoke Low German, and that's where the name comes from: “kieken” is Low German for “to look”. Today I live near the Lower Rhine. For kiting I usually head to Mirns or the Brouwersdam, and in Xanten I'm trying my hand at wing foiling.",
+    about1: "Before every session it's the same question: when is it worth going, and where? I wanted that answer at a glance, without opening apps every time.",
+    about2: "That's how Windkiek started as my after-hours project. I use the display every day and share the firmware for free as open source.",
+    about3: "If you like Windkiek, you can support me by buying the reTerminal through my link. It costs you nothing extra. You can then install the firmware right here on this page.",
     aboutSign: "See you on the water! Daniel",
     q1: "Which hardware do I need?", a1: "The Seeed reTerminal E1001 (ESP32-S3 with a 7.5-inch black-and-white ePaper, 800 × 480 pixels, battery and three keys). Other E-series models are not supported yet.",
     q2: "Where does the weather data come from?", a2: "From Open-Meteo.com with the “best match” model: the most suitable weather model is chosen for each place, for example KNMI Harmonie in the Netherlands. The display requests the data itself, there is no server in between.",

@@ -11,3 +11,6 @@ docs/*.docx
 ~$*
 __pycache__/
 Bilder/
+
+# Local project status notes
+Status.md
